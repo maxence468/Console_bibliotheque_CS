@@ -141,7 +141,7 @@ while (choix != 0)
                     do
                     {
                         choixSelect = Convert.ToInt32(Console.ReadLine());
-                    } while (choixSelect < 0 || choixSelect >= bibliotheques.Count);
+                    } while (choixSelect < 0 || choixSelect >= auteurs.Count);
                     Auteur auteur = auteurs[choixSelect];
                     Livre l = new Livre(nom, nbPage, auteur);
                     livres.Add(l);
@@ -155,4 +155,13 @@ while (choix != 0)
     }
 }
 
-Console.WriteLine("Aurevoir");
+Console.WriteLine(@"
+    _________________
+   <  Aurevoir et merci ! >
+    -----------------
+             \   ^__^
+              \  (♥♥)\_______
+                 (__)\       )\/\
+                     ||----w |        
+                     ||     ||
+");
